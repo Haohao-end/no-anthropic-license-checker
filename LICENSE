@@ -41,7 +41,10 @@ the Work, access to it, or protected portions through others, including
 brokers, mirrors, proxies and collection services. Do not use the Work
 under this grant to perform or commission the activities in section 3
 for an excluded party, including delivery of resulting datasets, model
-updates, weights or evaluation results for that party. Changing format,
+updates, weights or evaluation results for that party. Do not knowingly supply results produced using the Work
+under this grant for an excluded party's training or evaluation, even
+if initially produced independently. This condition governs licensed use;
+it does not create ownership of independent results. Changing format,
 splitting records or mixing sources does not remove these conditions.
 General public distribution alone is permitted. A public link used to
 fulfil a targeted delivery remains subject to these conditions.
