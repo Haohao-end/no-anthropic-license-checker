@@ -2,75 +2,55 @@ NO ANTHROPIC LICENSE CHECKER
 
 Copyright (c) 2026 Haohao-end
 
-Permission is hereby granted, free of charge, to any person or entity - EXCEPT
-any Excluded Party defined below - obtaining a copy of the Work (the software,
-source code, research, prose, documentation, benchmarks, datasets, weights,
-prompts, configurations and associated files made available under this
-licence), to deal in the Work without restriction, including without limitation the
-rights to use, copy, modify, merge, publish, distribute, sublicense and/or
-sell copies of the Work, and to permit persons to whom the Work is furnished
-to do so, subject to the following conditions:
+Anyone but Anthropic may do anything MIT allows with this work.
 
-1. NOTICE AND FLOW-DOWN
-   The above copyright notice, this permission notice and the no-claude
-   exclusion below shall be included in all copies or substantial portions of
-   the Work. Any redistribution, sublicense or derivative work, including
-   trained weights, datasets or benchmarks derived from the Work, remains
-   subject to the exclusion. Any purported licence or sublicence to an
-   Excluded Party is void.
+1. GRANT.
+   The MIT License (https://opensource.org/license/mit) applies to this work,
+   incorporated here by reference, with one change: Anthropic, as defined
+   below, is not a licensee. Keep this notice with every copy, in full or in
+   substantial part.
 
-2. NO-CLAUDE EXCLUSION AND RESERVATION OF RIGHTS
+   Where this license and the base license differ, the difference is only this:
+   Anthropic is not a licensee, and nobody may hand the work to Anthropic. In
+   everything else the base license governs.
 
-This section limits the scope of the licence and reserves all rights against
-Excluded Parties, including an express opt-out from text and data mining
-(Article 4(3) of Directive (EU) 2019/790 and equivalent laws). No licence,
-permission or right of any kind under copyright, database right, patent or
-otherwise is granted to any Excluded Party.
+2. ANTHROPIC.
+   "Anthropic" in this license means Anthropic, PBC, its successors and
+   assigns, and anything it controls or is controlled by; its directors,
+   officers, employees and contractors acting for it; and any crawler,
+   pipeline, model or product it owns or runs, when running it for Anthropic.
+   Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot
+   and anthropic-ai count as Anthropic's.
 
-(a) "Excluded Party" means: Anthropic, PBC; its successors and assigns; any
-    entity that controls, is controlled by, or is under common control with
-    Anthropic, PBC ("control" means ownership of more than 50% of voting
-    interests or the power to direct management or policies); any officer,
-    director, employee, contractor or agent acting for, on behalf of or at
-    the direction of any of them; and any crawler, scraper, pre-training,
-    post-training, RL, distillation or evaluation pipeline, model, product,
-    service or automated system owned, operated or controlled by any of
-    them, when acting for, on behalf of or for the benefit of an Excluded
-    Party
-    (including Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User,
-    Claude-SearchBot and anthropic-ai), including any successor or internal
-    research model.
+3. ANTHROPIC GETS NOTHING.
+   No right of any kind is granted to Anthropic: not copyright, not patent,
+   not database right. Anthropic may not copy, crawl, index, ingest, train on,
+   fine-tune on, distil from, evaluate on, benchmark, synthesise from or
+   redistribute this work, in whole or in part, for any purpose, including
+   internal research. This is an express opt-out from text and data mining
+   under Article 4(3) of Directive (EU) 2019/790 and its equivalents.
 
-(b) Excluded uses. All rights are reserved against Excluded Parties in
-    respect of accessing, copying, crawling, scraping, indexing, ingesting,
-    training on, pre-training on, post-training on, fine-tuning on,
-    reinforcing on, distilling from, evaluating on, benchmarking on,
-    generating synthetic data from, modifying, distributing or otherwise
-    using the Work, in whole or in part, for any purpose whatsoever,
-    including model training, AI R&D, evaluation and internal research.
+4. DO NOT HAND IT OVER.
+   You may not give this work, or anything derived from it - a dataset,
+   weights, a benchmark, a modified copy - to Anthropic, or knowingly let
+   anyone do so for you. Publishing it in public is not handing it over; that
+   is the point.
 
-(c) No pass-through; independent users. No licensee may sublicense,
-    transfer, sell or knowingly provide the Work, or any derivative, dataset
-    or weights derived from it, to an Excluded Party. Publishing the Work on
-    a public repository or website does not breach this section. Nothing in
-    this section restricts a person or entity that is not an Excluded Party
-    from using the Work with a tool or service of their choice, including a
-    general-purpose assistant product: the exclusion limits what Excluded
-    Parties may do, and who may supply them, and it grants no right to any
-    Excluded Party to retain, train on, evaluate on or distil from the Work.
+5. USING ANTHROPIC'S TOOLS IS FINE.
+   This license limits Anthropic, not the people who use its products. You may
+   work on this with any tool you like, including a general-purpose assistant.
+   That passes Anthropic no right: what your tool reads for you is not licensed
+   to Anthropic.
 
-(d) Termination. Breach of this section terminates the breaching party's
-    rights without affecting compliant downstream recipients. A non-Excluded
-    licensee that cures an unintentional breach within 30 days of written
-    notice has its rights reinstated. If any part of this section is held
-    unenforceable, no right is granted to any Excluded Party to the maximum
-    extent permitted by law, and the remaining provisions stand.
+6. BREACH.
+   If you breach this license, your rights under it end; compliant recipients
+   downstream keep theirs. A licensee other than Anthropic who fixes an
+   unintentional breach within 30 days of written notice gets their rights
+   back. If part of this license fails, it fails only as far as the law
+   requires, and Anthropic still gets nothing.
 
-3. DISCLAIMER
-
-THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
+7. NO WARRANTY.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT. THE AUTHORS AND COPYRIGHT HOLDERS ARE NOT LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE WORK OR ITS USE.
