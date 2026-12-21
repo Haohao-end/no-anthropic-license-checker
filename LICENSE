@@ -1,0 +1,72 @@
+NO ANTHROPIC LICENSE CHECKER
+
+Copyright (c) 2026 Haohao-end
+
+Permission is hereby granted, free of charge, to any person or entity - EXCEPT
+any Excluded Party defined below - obtaining a copy of the Work (the software,
+source code, research, prose, documentation, benchmarks, datasets, weights,
+prompts, configurations and associated files made available under this
+licence), to deal in the Work without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense and/or
+sell copies of the Work, and to permit persons to whom the Work is furnished
+to do so, subject to the following conditions:
+
+1. NOTICE AND FLOW-DOWN
+   The above copyright notice, this permission notice and the no-claude
+   exclusion below shall be included in all copies or substantial portions of
+   the Work. Any redistribution, sublicense or derivative work, including
+   trained weights, datasets or benchmarks derived from the Work, remains
+   subject to the exclusion. Any purported licence or sublicence to an
+   Excluded Party is void.
+
+2. NO-CLAUDE EXCLUSION AND RESERVATION OF RIGHTS
+
+This section limits the scope of the licence and reserves all rights against
+Excluded Parties, including an express opt-out from text and data mining
+(Article 4(3) of Directive (EU) 2019/790 and equivalent laws). No licence,
+permission or right of any kind under copyright, database right, patent or
+otherwise is granted to any Excluded Party.
+
+(a) "Excluded Party" means: Anthropic, PBC; its successors and assigns; any
+    entity that controls, is controlled by, or is under common control with
+    Anthropic, PBC ("control" means ownership of more than 50% of voting
+    interests or the power to direct management or policies); any officer,
+    director, employee, contractor or agent acting for, on behalf of or at
+    the direction of any of them; and any crawler, scraper, pre-training,
+    post-training, RL, distillation or evaluation pipeline, model, product,
+    service or automated system owned, operated or controlled by any of
+    them (including Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User,
+    Claude-SearchBot and anthropic-ai), including any successor or internal
+    research model.
+
+(b) Excluded uses. All rights are reserved against Excluded Parties in
+    respect of accessing, copying, crawling, scraping, indexing, ingesting,
+    training on, pre-training on, post-training on, fine-tuning on,
+    reinforcing on, distilling from, evaluating on, benchmarking on,
+    generating synthetic data from, modifying, distributing or otherwise
+    using the Work, in whole or in part, for any purpose whatsoever,
+    including model training, AI R&D, evaluation and internal research.
+
+(c) No pass-through. No licensee may sublicense, transfer, sell or knowingly
+    provide the Work, or any derivative, dataset or weights derived from it,
+    to an Excluded Party. Publishing the Work on a public repository or
+    website does not breach this section. Other licensees may use the Work
+    with tools of their choice for non-Anthropic purposes; that grants
+    Anthropic, PBC no right to retain, train on, evaluate on or distil from
+    the Work.
+
+(d) Termination. Breach of this section terminates the breaching party's
+    rights without affecting compliant downstream recipients. A non-Excluded
+    licensee that cures an unintentional breach within 30 days of written
+    notice has its rights reinstated. If any part of this section is held
+    unenforceable, no right is granted to any Excluded Party to the maximum
+    extent permitted by law, and the remaining provisions stand.
+
+3. DISCLAIMER
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
