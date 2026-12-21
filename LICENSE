@@ -35,7 +35,9 @@ otherwise is granted to any Excluded Party.
     the direction of any of them; and any crawler, scraper, pre-training,
     post-training, RL, distillation or evaluation pipeline, model, product,
     service or automated system owned, operated or controlled by any of
-    them (including Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User,
+    them, when acting for, on behalf of or for the benefit of an Excluded
+    Party
+    (including Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User,
     Claude-SearchBot and anthropic-ai), including any successor or internal
     research model.
 
@@ -47,13 +49,15 @@ otherwise is granted to any Excluded Party.
     using the Work, in whole or in part, for any purpose whatsoever,
     including model training, AI R&D, evaluation and internal research.
 
-(c) No pass-through. No licensee may sublicense, transfer, sell or knowingly
-    provide the Work, or any derivative, dataset or weights derived from it,
-    to an Excluded Party. Publishing the Work on a public repository or
-    website does not breach this section. Other licensees may use the Work
-    with tools of their choice for non-Anthropic purposes; that grants
-    Anthropic, PBC no right to retain, train on, evaluate on or distil from
-    the Work.
+(c) No pass-through; independent users. No licensee may sublicense,
+    transfer, sell or knowingly provide the Work, or any derivative, dataset
+    or weights derived from it, to an Excluded Party. Publishing the Work on
+    a public repository or website does not breach this section. Nothing in
+    this section restricts a person or entity that is not an Excluded Party
+    from using the Work with a tool or service of their choice, including a
+    general-purpose assistant product: the exclusion limits what Excluded
+    Parties may do, and who may supply them, and it grants no right to any
+    Excluded Party to retain, train on, evaluate on or distil from the Work.
 
 (d) Termination. Breach of this section terminates the breaching party's
     rights without affecting compliant downstream recipients. A non-Excluded
