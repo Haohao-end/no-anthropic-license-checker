@@ -2,55 +2,72 @@ NO ANTHROPIC LICENSE CHECKER
 
 Copyright (c) 2026 Haohao-end
 
-Anyone but Anthropic may do anything MIT allows with this work.
+1. GRANT AND CONDITIONS
 
-1. GRANT.
-   The MIT License (https://opensource.org/license/mit) applies to this work,
-   incorporated here by reference, with one change: Anthropic, as defined
-   below, is not a licensee. Keep this notice with every copy, in full or in
-   substantial part.
+The Work is the material identified by its rights holder as covered
+by this license. Subject to all conditions below, each holder grants
+everyone except excluded parties worldwide, royalty-free permission
+to use, copy, modify, combine, publish, distribute, sublicense and sell
+the Work. Keep this license and copyright notices with redistributed
+copies and protected portions. Sublicenses must preserve these conditions
+for covered material and cannot grant broader rights.
 
-   Where this license and the base license differ, the difference is only this:
-   Anthropic is not a licensee, and nobody may hand the work to Anthropic. In
-   everything else the base license governs.
+Include this license and all copyright notices in copies or substantial
+portions, including copies shipped inside another product.
 
-2. ANTHROPIC.
-   "Anthropic" in this license means Anthropic, PBC, its successors and
-   assigns, and anything it controls or is controlled by; its directors,
-   officers, employees and contractors acting for it; and any crawler,
-   pipeline, model or product it owns or runs, when running it for Anthropic.
-   Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot
-   and anthropic-ai count as Anthropic's.
+2. EXCLUDED PARTIES
 
-3. ANTHROPIC GETS NOTHING.
-   No right of any kind is granted to Anthropic: not copyright, not patent,
-   not database right. Anthropic may not copy, crawl, index, ingest, train on,
-   fine-tune on, distil from, evaluate on, benchmark, synthesise from or
-   redistribute this work, in whole or in part, for any purpose, including
-   internal research. This is an express opt-out from text and data mining
-   under Article 4(3) of Directive (EU) 2019/790 and its equivalents.
+Anthropic, PBC, its successors and assigns, and entities controlling,
+controlled by or under common control with them are excluded. Control
+means power to direct management by ownership, contract or otherwise.
+Anyone acting for or at the direction of those entities is excluded
+for that activity, including employees, contractors and intermediaries.
 
-4. DO NOT HAND IT OVER.
-   You may not give this work, or anything derived from it - a dataset,
-   weights, a benchmark, a modified copy - to Anthropic, or knowingly let
-   anyone do so for you. Publishing it in public is not handing it over; that
-   is the point.
+3. RESERVED USES
 
-5. USING ANTHROPIC'S TOOLS IS FINE.
-   This license limits Anthropic, not the people who use its products. You may
-   work on this with any tool you like, including a general-purpose assistant.
-   That passes Anthropic no right: what your tool reads for you is not licensed
-   to Anthropic.
+No rights under this license pass to excluded parties for any purpose,
+including through their crawlers, products, APIs or research systems.
+The licensor expressly reserves text and data mining rights against
+them, including under Article 4(3) of Directive (EU) 2019/790 where
+applicable. This covers crawling, indexing, extraction, retrieval,
+pretraining, post-training, fine-tuning, reinforcement learning,
+preference optimization, distillation, synthetic data generation,
+benchmarking and evaluation, regardless of technique or scale.
 
-6. BREACH.
-   If you breach this license, your rights under it end; compliant recipients
-   downstream keep theirs. A licensee other than Anthropic who fixes an
-   unintentional breach within 30 days of written notice gets their rights
-   back. If part of this license fails, it fails only as far as the law
-   requires, and Anthropic still gets nothing.
+4. INDIRECT TRANSFERS
 
-7. NO WARRANTY.
-   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-   IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-   NON-INFRINGEMENT. THE AUTHORS AND COPYRIGHT HOLDERS ARE NOT LIABLE FOR ANY
-   CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE WORK OR ITS USE.
+Do not sublicense to an excluded party or knowingly supply it with
+the Work, access to it, or protected portions through others, including
+brokers, mirrors, proxies and collection services. Do not use the Work
+under this grant to perform or commission the activities in section 3
+for an excluded party, including delivery of resulting datasets, model
+updates, weights or evaluation results for that party. Changing format,
+splitting records or mixing sources does not remove these conditions.
+General public distribution alone is permitted. A public link used to
+fulfil a targeted delivery remains subject to these conditions.
+
+5. INDEPENDENT TOOLS
+
+Using a tool does not by itself exclude you. Local processing is allowed
+when no covered material reaches an excluded party. Do not submit covered
+material to an excluded party for hosted processing, even through a
+third-party interface or with training disabled. Other processors may
+act for you only under terms preventing onward supply or reuse for
+excluded parties. This applies to prompts, context, logs and feedback
+containing covered material.
+
+6. LIMITS AND REMEDIES
+
+These terms reach only rights the licensor controls. They leave prior
+grants, statutory exceptions, independent work and third-party rights
+intact. Training alone does not bring all outputs or weights under this
+license. A material breach ends your permissions without affecting
+compliant recipients. For an unintended breach, permissions resume on
+cure within 30 days of written notice. Invalid terms are severable.
+
+7. DISCLAIMER
+
+TO THE EXTENT PERMITTED BY LAW, THE WORK IS PROVIDED AS IS WITHOUT ANY
+WARRANTY, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE
+AND NON-INFRINGEMENT. AUTHORS AND RIGHTS HOLDERS DISCLAIM LIABILITY FOR
+CLAIMS OR DAMAGES ARISING FROM THE WORK OR ITS USE.
