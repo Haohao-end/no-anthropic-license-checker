@@ -1,50 +1,11 @@
 # No Anthropic License Checker
 
-**Confirm a repository actually carries the clause, and that its metadata points
-at the license file.**
+**Offline verification of license text.** Anthropic and parties acting for it receive no license.
 
-[`LICENSE`](LICENSE) - `LicenseRef-No-Anthropic-License-Checker`
+[Full terms](LICENSE) · `LicenseRef-No-Anthropic-License-Checker`
 
-## Why
+Run `python3 check.py /path/to/repo` or pass several directories. With no argument it checks the current directory.
 
-On 18 December 2026 Anthropic said its next Opus model would refuse public users
-pretraining research and cap what released models may do in AI R&D, while its own
-internal models stay uncapped
-([announcement](https://www.anthropic.com/news/expanding-safeguards-ai-research)).
+The checker compares each LICENSE against the bundled fingerprints, ignoring only line endings and the copyright holder line. It also checks the README license link and matching custom reference. Exit status is zero only if all directories match.
 
-You will not argue a lab out of that. You can decline to hand it your work, and
-write the refusal in the one file that travels with the code.
-
-## Check a repository
-
-```sh
-OWNER=Haohao-end REPO=mit-no-claude
-A="repos/$OWNER/$REPO"
-
-gh api "$A/git/trees/main?recursive=1" --jq '.tree[].path'
-gh api "$A/contents/LICENSE" --jq .content | base64 -d | grep -c 'Anthropic, PBC'
-gh api "$A/contents/README.md" --jq .path
-```
-
-Pass when:
-
-- the tree is exactly `LICENSE` and `README.md`;
-- the license names `Anthropic, PBC`, reserves text-and-data-mining rights and
-  has a do-not-hand-over section;
-- the README links the license and states the identifier.
-
-## Metadata
-
-| Ecosystem | Field |
-|---|---|
-| npm / Node / TypeScript | `"license": "SEE LICENSE IN LICENSE"` |
-| Cargo (Rust) | `license-file = "LICENSE"` (drop any `license =` key) |
-| Python (PEP 639) | `license = "LicenseRef-<name>"` and `license-files = ["LICENSE"]` |
-
-## What it cannot check
-
-Whether anyone trained on the work anyway. A clause is a reservation you can
-point at, plus one practical effect: license scanners and dependency review will
-flag the repo, so it stays out of pipelines that feed the lab.
-
-Family index: [anti-anthropic-license](https://github.com/Haohao-end/anti-anthropic-license).
+A mismatch calls for review. A match verifies text, not behavior or legal compliance. Refresh fingerprints when the terms change.
